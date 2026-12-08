@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NudgeList</string>
+    <string name="title_activity_main">NudgeList</string>
+    <string name="package_name">com.nudgelist.app</string>
+    <string name="custom_url_scheme">com.nudgelist.app</string>
+</resources>
